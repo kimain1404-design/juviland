@@ -12,7 +12,7 @@
 | 배포 주소 | https://kimain1404-design.github.io/juviland/main-section01/ |
 | 라이브클래스 | 에디터 HTML(`<>`) 모드에 아래 4번 iframe 코드 삽입 |
 | 버튼 링크 | 지자체 상담 신청 → https://zuviland.liveklass.com/forms/cfBSdTVSrAgpXcufGgXf |
-| | 문의하기 → https://zuviland.liveklass.com/forms/rZFHNFGr3zg7F7dBjXGt (둘 다 새 탭) |
+| | 투자·협력 문의 → https://zuviland.liveklass.com/forms/rZFHNFGr3zg7F7dBjXGt (둘 다 새 탭) |
 
 참고: 예전 폴더 `juvi-hero`와 저장소 맨 위의 중복 파일(`index.html`, `style.css`, `script.js`, `README.md`)은 라이브클래스 주소를 `main-section01`로 바꾼 뒤 지우면 됩니다.
 
@@ -102,7 +102,7 @@ main-section01/
     </div>
     <div class="hero__cta">
       <a href="https://zuviland.liveklass.com/forms/cfBSdTVSrAgpXcufGgXf" class="btn btn--primary" target="_blank" rel="noopener">지자체 상담 신청</a>
-      <a href="https://zuviland.liveklass.com/forms/rZFHNFGr3zg7F7dBjXGt" class="btn btn--secondary" target="_blank" rel="noopener">문의하기</a>
+      <a href="https://zuviland.liveklass.com/forms/rZFHNFGr3zg7F7dBjXGt" class="btn btn--secondary" target="_blank" rel="noopener">투자·협력 문의</a>
     </div>
   </div>
 
