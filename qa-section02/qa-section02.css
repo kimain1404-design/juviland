@@ -1,7 +1,7 @@
 /* =========================================================
    쥬비랜드 qa-section02 – 문의 바로가기 카드
-   qa-section02(pc)  ≥ 1200px : 1600 시안을 화면 폭에 맞춰 비율 축소, 3열
-   qa-section02(mob) ≤ 1199px : 1080 시안 비율, 세로 3줄
+   qa-section02(pc)  ≥ 1200px : 1600 시안을 화면 폭에 맞춰 비율 축소, 2열
+   qa-section02(mob) ≤ 1199px : 1080 시안 비율, 세로 2줄
                                  (태블릿은 글자 크기를 648px 화면 기준에서 고정, 카드는 화면 폭을 채움)
    ========================================================= */
 
@@ -14,7 +14,6 @@
   --brand-primary: #082548;
   --tile-base: #f8f4e9;
   --tile-warm: #f5d9c4;
-  --tile-nature: #a9cd87;
   --ease-out: cubic-bezier(.22, 1, .36, 1);
   --ease-back: cubic-bezier(.34, 1.56, .64, 1);
 
@@ -73,7 +72,6 @@ img { display: block; }
 .sc__tile img { width: calc(29.6 * var(--u)); height: auto; }
 .sc__tile--base   { background: var(--tile-base); }
 .sc__tile--warm   { background: var(--tile-warm); }
-.sc__tile--nature { background: var(--tile-nature); }
 
 .sc__arrow {
   grid-column: 2; grid-row: 1;
@@ -121,8 +119,6 @@ img { display: block; }
   overflow: hidden;
   text-overflow: ellipsis;
 }
-.sc--en .sc__title,
-.sc--en .sc__desc { letter-spacing: -0.02em; }
 
 /* ---------- 상호작용 : 마우스를 올리면 카드가 떠오르고 화살표가 남색으로 ---------- */
 @media (hover: hover) {
